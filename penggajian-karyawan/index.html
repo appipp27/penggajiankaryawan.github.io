@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistem Penggajian Karyawan</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Sistem Penggajian Karyawan</h1>
+
+        <div class="card">
+
+            <!-- NIK -->
+            <div class="input-group">
+
+                <label>NIK</label>
+
+                <input type="text" id="nik" placeholder="Masukkan NIK">
+
+            </div>
+
+            <!-- Nama -->
+            <div class="input-group">
+
+                <label>Nama Karyawan</label>
+
+                <input type="text" id="nama" placeholder="Masukkan Nama">
+
+            </div>
+
+            <!-- Jenis Kelamin -->
+            <div class="input-group">
+
+                <label>Jenis Kelamin</label>
+
+                <select id="jk">
+
+                    <option class="gender" value="">Pilih Jenis Kelamin</option>
+
+                    <option class="gender">Laki-laki</option>
+
+                    <option class="gender">Perempuan</option>
+
+                </select>
+
+            </div>
+
+            <!-- Tanggal Lahir -->
+            <div class="input-group">
+
+                <label>Tanggal Lahir</label>
+
+                <input type="date" id="tgl">
+
+            </div>
+
+            <!-- Gaji Pokok -->
+            <div class="input-group">
+
+                <label>Gaji Pokok</label>
+
+                <input type="number" id="gaji" placeholder="Masukkan Gaji Pokok">
+
+            </div>
+
+            <!-- Jumlah Hari Lembur -->
+            <div class="input-group">
+
+                <label>Jumlah Hari Lembur</label>
+
+                <input type="number" id="lembur" placeholder="Contoh : 5">
+
+            </div>
+
+            <!-- BPJS -->
+            <div class="input-group">
+
+                <label>BPJS</label>
+
+                <input type="number" id="bpjs" placeholder="Masukkan BPJS">
+
+            </div>
+
+            <!-- Pajak -->
+            <div class="input-group">
+
+                <label>Pajak</label>
+
+                <input type="number" id="pajak" placeholder="Masukkan Pajak">
+
+            </div>
+
+            <!-- Gaji Bersih -->
+            <div class="input-group">
+
+                <label>Gaji Bersih</label>
+
+                <input type="text" id="bersih" readonly>
+
+            </div>
+
+            <!-- Tombol -->
+
+            <div class="button-group">
+
+                <button onclick="hitungGaji()">
+
+                    Hitung
+
+                </button>
+
+                <button onclick="simpanData()">
+
+                    Simpan
+
+                </button>
+
+                <button onclick="resetForm()">
+
+                    Reset
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <!-- Pencarian -->
+
+        <input
+            type="text"
+            id="cari"
+            placeholder="Cari berdasarkan Nama atau NIK..."
+            onkeyup="cariData()">
+
+        <br><br>
+
+        <!-- Tabel -->
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>NIK</th>
+
+                    <th>Nama</th>
+
+                    <th>Jenis Kelamin</th>
+
+                    <th>Tanggal Lahir</th>
+
+                    <th>Gaji Bersih</th>
+
+                    <th>Aksi</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="dataTabel">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
